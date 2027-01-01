@@ -80,7 +80,7 @@ fun KeyRestoreDialog(
                         )
                     }
 
-                    if (hint != KeyHint.Missing) {
+                    if (true) {
                         Spacer(Modifier.height(16.dp))
                         OutlinedTextField(
                             value = passphrase,
@@ -100,7 +100,7 @@ fun KeyRestoreDialog(
                 Button(
                     onClick = { onConfirm(passphrase) },
                     shapes = ButtonDefaults.shapes(),
-                    enabled = passphrase.isNotEmpty() && !working && hint != KeyHint.Missing
+                    enabled = passphrase.isNotEmpty() && !working
                 ) { Text(stringResource(Res.string.common_restore)) }
             }
         },
