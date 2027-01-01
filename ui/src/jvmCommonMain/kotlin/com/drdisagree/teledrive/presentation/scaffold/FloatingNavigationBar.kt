@@ -46,13 +46,13 @@ internal fun FloatingNavigationBar(
 
     val pillX by animateDpAsState(
         targetValue = selectedSlot?.left ?: 0.dp,
-        animationSpec = spring(dampingRatio = 0.8f, stiffness = Spring.StiffnessMediumLow),
+        animationSpec = spring(dampingRatio = 0.8f, stiffness = Spring.StiffnessMedium),
         label = "pillX"
     )
 
     val pillWidth by animateDpAsState(
         targetValue = selectedSlot?.width ?: 0.dp,
-        animationSpec = spring(dampingRatio = 0.8f, stiffness = Spring.StiffnessMediumLow),
+        animationSpec = spring(dampingRatio = 0.8f, stiffness = Spring.StiffnessMedium),
         label = "pillWidth"
     )
 
@@ -77,7 +77,7 @@ internal fun FloatingNavigationBar(
                                 )
                             } else {
                                 Modifier.neoBrutalBox(shape = RoundedCornerShape(4.dp), shadowOffset = 3.dp).background(
-                                    color = MaterialTheme.colorScheme.secondaryContainer,
+                                    color = MaterialTheme.colorScheme.primaryContainer,
                                     shape = RoundedCornerShape(4.dp)
                                 )
                             }
