@@ -21,7 +21,18 @@ Built with a sharp **Neo-Brutalist UI** — 4dp corners, solid ink borders, hard
 
 ---
 
-## [ 02 // FEATURES ]
+## [ 02 // SCREENSHOTS ]
+
+<p align="center">
+  <img src=".github/screenshots/home.jpg" width="24%" alt="Home" />
+  <img src=".github/screenshots/files.jpg" width="24%" alt="Files" />
+  <img src=".github/screenshots/gallery.jpg" width="24%" alt="Gallery" />
+  <img src=".github/screenshots/settings.jpg" width="24%" alt="Settings" />
+</p>
+
+---
+
+## [ 03 // FEATURES ]
 
 | MODULE | DESCRIPTION |
 | :--- | :--- |
@@ -34,7 +45,7 @@ Built with a sharp **Neo-Brutalist UI** — 4dp corners, solid ink borders, hard
 
 ---
 
-## [ 03 // DOWNLOAD ]
+## [ 04 // DOWNLOAD ]
 
 Grab the latest builds from **[Releases](https://github.com/shash-exe/S-DRIVE/releases)**:
 
@@ -43,7 +54,7 @@ Grab the latest builds from **[Releases](https://github.com/shash-exe/S-DRIVE/re
 
 ---
 
-## [ 04 // SETUP: GET TELEGRAM API ID & HASH ]
+## [ 05 // SETUP: GET TELEGRAM API ID & HASH ]
 
 S-DRIVE does not bundle any developer credentials — every user enters their own on first launch.
 
@@ -60,7 +71,7 @@ S-DRIVE does not bundle any developer credentials — every user enters their ow
 
 ---
 
-## [ 05 // BUILD FROM SOURCE ]
+## [ 06 // BUILD FROM SOURCE ]
 
 ```powershell
 # Desktop (run live)
@@ -75,6 +86,6 @@ S-DRIVE does not bundle any developer credentials — every user enters their ow
 
 ---
 
-## [ 06 // AUTHOR ]
+## [ 07 // AUTHOR ]
 
 Built & maintained by **[SHASH](https://github.com/shash-exe)**.
