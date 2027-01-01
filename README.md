@@ -60,20 +60,7 @@ S-DRIVE does not bundle any developer credentials — every user enters their ow
 
 ---
 
-## [ 05 // SCREENSHOTS ]
-
-Drop your clean desktop & mobile screenshots into .github/screenshots/ as home.png, gallery.png, and mobile.png, then uncomment:
-
-<!--
-<p align="center">
-  <img src=".github/screenshots/home.png" width="48%" />
-  <img src=".github/screenshots/gallery.png" width="48%" />
-</p>
--->
-
----
-
-## [ 06 // BUILD FROM SOURCE ]
+## [ 05 // BUILD FROM SOURCE ]
 
 ```powershell
 # Desktop (run live)
@@ -86,10 +73,8 @@ Drop your clean desktop & mobile screenshots into .github/screenshots/ as home.p
 .\gradlew.bat :android:assembleDebug
 ```
 
-> Make sure local.properties points to your Android SDK (sdk.dir=C:\\Android\\Sdk).
-
 ---
 
-## [ 07 // AUTHOR ]
+## [ 06 // AUTHOR ]
 
 Built & maintained by **[SHASH](https://github.com/shash-exe)**.
