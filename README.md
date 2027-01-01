@@ -24,10 +24,10 @@ Built with a sharp **Neo-Brutalist UI** — 4dp corners, solid ink borders, hard
 ## [ 02 // SCREENSHOTS ]
 
 <p align="center">
-  <img src=".github/screenshots/home.jpg" width="24%" alt="Home" />
-  <img src=".github/screenshots/files.jpg" width="24%" alt="Files" />
-  <img src=".github/screenshots/gallery.jpg" width="24%" alt="Gallery" />
-  <img src=".github/screenshots/settings.jpg" width="24%" alt="Settings" />
+  <img src=".github/screenshots/home.png" width="24%" alt="Home" />
+  <img src=".github/screenshots/files.png" width="24%" alt="Files" />
+  <img src=".github/screenshots/gallery.png" width="24%" alt="Gallery" />
+  <img src=".github/screenshots/settings.png" width="24%" alt="Settings" />
 </p>
 
 ---
