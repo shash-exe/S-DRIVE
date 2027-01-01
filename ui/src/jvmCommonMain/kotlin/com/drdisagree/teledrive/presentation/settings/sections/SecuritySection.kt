@@ -242,7 +242,7 @@ internal fun SecuritySection(state: SettingsUiState, viewModel: SettingsViewMode
                 title = stringResource(Res.string.settings_encrypt_uploads),
                 subtitle = stringResource(Res.string.settings_files_sealed_leaving_device),
                 checked = encrypting,
-                enabled = !checkingBackup,
+                enabled = true,
                 onChange = { value ->
                     if (value) {
                         if (keyReady) viewModel.enableEncryption() else needKey(true)
@@ -294,14 +294,13 @@ internal fun SecuritySection(state: SettingsUiState, viewModel: SettingsViewMode
 
                     else -> stringResource(Res.string.settings_looking_for_key_backup)
                 },
-                enabled = !keyReady && (keyHint is KeyHint.Loaded || keyHint == KeyHint.Failed),
+                enabled = !keyReady,
                 onClick = {
                     if (keyHint == KeyHint.Failed) {
                         viewModel.loadKeyHint()
-                    } else {
-                        enablingEncryption = false
-                        showKeyRestoreDialog = true
                     }
+                    enablingEncryption = false
+                    showKeyRestoreDialog = true
                 }
             )
         }
