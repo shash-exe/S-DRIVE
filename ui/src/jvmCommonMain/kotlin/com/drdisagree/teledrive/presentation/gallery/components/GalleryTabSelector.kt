@@ -5,7 +5,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
@@ -16,6 +16,7 @@ import com.drdisagree.teledrive.presentation.components.glass.GlassToolbarItem
 import com.drdisagree.teledrive.presentation.components.glass.LocalGlassBackdrop
 import com.drdisagree.teledrive.presentation.gallery.GalleryTab
 import com.drdisagree.teledrive.presentation.platform.LocalPlatformCapabilities
+import com.drdisagree.teledrive.presentation.theme.neoBrutalBox
 
 @OptIn(ExperimentalMaterial3ExpressiveApi::class)
 @Composable
@@ -25,6 +26,7 @@ internal fun GalleryTabSelector(
 ) {
     val backdrop = LocalGlassBackdrop.current
     val compact = LocalPlatformCapabilities.current.usesPointerSelection
+    val shape = RoundedCornerShape(4.dp)
 
     Box(modifier = Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
         if (backdrop != null) {
@@ -38,7 +40,8 @@ internal fun GalleryTabSelector(
             Box(
                 modifier = Modifier
                     .padding(horizontal = 12.dp, vertical = 8.dp)
-                    .background(MaterialTheme.colorScheme.surfaceContainer, CircleShape)
+                    .neoBrutalBox(shape = shape, shadowOffset = 3.dp)
+                    .background(MaterialTheme.colorScheme.surfaceContainer, shape)
                     .padding(horizontal = 6.dp, vertical = 4.dp)
             ) {
                 TabButtons(selected, onSelect, null, compact)

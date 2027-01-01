@@ -27,7 +27,20 @@ import androidx.compose.foundation.layout.union
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationRail
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.width
+import com.drdisagree.teledrive.presentation.theme.neoBrutalBox
+import androidx.compose.ui.unit.sp
+import androidx.compose.ui.draw.clip
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.interaction.collectIsHoveredAsState
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.clickable
 import androidx.compose.material3.NavigationRailItem
 import androidx.compose.material3.NavigationRailItemDefaults
 import androidx.compose.ui.text.font.FontWeight
@@ -192,37 +205,55 @@ internal fun MainScaffold(
                     TopLevelDestination.entries.forEach { destination ->
                         val selected = currentDestination.belongsTo(destination, useRail)
 
-                        NavigationRailItem(
-                            selected = selected,
-                            onClick = {
-                                if (currentDestination?.hasRoute(destination.route::class) != true) {
-                                    val from = TopLevelDestination.entries.indexOfFirst {
-                                        currentDestination.belongsTo(it, useRail)
-                                    }
+                        val interactionSource = remember { MutableInteractionSource() }
+                        val hovered by interactionSource.collectIsHoveredAsState()
+                        val itemShape = RoundedCornerShape(4.dp)
+                        val boxBg = when {
+                            selected -> MaterialTheme.colorScheme.primary
+                            hovered -> MaterialTheme.colorScheme.surfaceContainerHigh
+                            else -> MaterialTheme.colorScheme.background
+                        }
 
-                                    navigateTopLevel(navController, tabSwitch, from, destination)
+                        Column(
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            verticalArrangement = Arrangement.Center,
+                            modifier = Modifier
+                                .width(68.dp).padding(vertical = 6.dp)
+                                .then(
+                                    if (isNeoBrutal && (selected || hovered)) {
+                                        Modifier.neoBrutalBox(shape = itemShape, shadowOffset = if (selected) 3.dp else 2.dp)
+                                    } else {
+                                        Modifier
+                                    }
+                                )
+                                .clip(itemShape)
+                                .background(boxBg, itemShape)
+                                .clickable(
+                                    interactionSource = interactionSource,
+                                    indication = null
+                                ) {
+                                    if (currentDestination?.hasRoute(destination.route::class) != true) {
+                                        val from = TopLevelDestination.entries.indexOfFirst {
+                                            currentDestination.belongsTo(it, useRail)
+                                        }
+                                        navigateTopLevel(navController, tabSwitch, from, destination)
+                                    }
                                 }
-                            },
-                            colors = NavigationRailItemDefaults.colors(
-                                indicatorColor = if (isNeoBrutal) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.secondaryContainer,
-                                selectedIconColor = if (isNeoBrutal) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSecondaryContainer,
-                                selectedTextColor = MaterialTheme.colorScheme.onSurface,
-                                unselectedIconColor = MaterialTheme.colorScheme.onSurfaceVariant,
-                                unselectedTextColor = MaterialTheme.colorScheme.onSurfaceVariant
-                            ),
-                            icon = {
-                                Icon(
-                                    if (selected) destination.selectedIcon else destination.icon,
-                                    contentDescription = stringResource(destination.labelRes)
-                                )
-                            },
-                            label = {
-                                Text(
-                                    text = if (isNeoBrutal) stringResource(destination.labelRes).uppercase() else stringResource(destination.labelRes),
-                                    fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium
-                                )
-                            }
-                        )
+                                .fillMaxWidth().padding(horizontal = 4.dp, vertical = 10.dp)
+                        ) {
+                            Icon(
+                                if (selected) destination.selectedIcon else destination.icon,
+                                contentDescription = stringResource(destination.labelRes),
+                                tint = if (selected) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface
+                            )
+                            Spacer(Modifier.height(4.dp))
+                            Text(
+                                text = stringResource(destination.labelRes).uppercase(),
+                                fontSize = 10.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = if (selected) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface
+                            )
+                        }
                     }
                 }
                 if (borderStroke != null) {

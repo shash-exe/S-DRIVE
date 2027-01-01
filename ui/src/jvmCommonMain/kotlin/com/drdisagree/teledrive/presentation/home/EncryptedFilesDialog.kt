@@ -1,4 +1,7 @@
 package com.drdisagree.teledrive.presentation.home
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.ui.unit.dp
+import com.drdisagree.teledrive.presentation.theme.LocalNeoBrutalBorder
 
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -29,14 +32,14 @@ fun EncryptedFilesDialog(
         text = { FocusRingHost { Text(pluralStringResource(Res.plurals.home_encrypted_message, count, count)) } },
         confirmButton = {
             FocusRingHost {
-                Button(onClick = onOpenSettings, shapes = ButtonDefaults.shapes()) {
+                Button(onClick = onOpenSettings, shape = RoundedCornerShape(4.dp), border = LocalNeoBrutalBorder.current) {
                     Text(stringResource(Res.string.home_encrypted_open_settings))
                 }
             }
         },
         dismissButton = {
             FocusRingHost {
-                OutlinedButton(onClick = onDismiss, shapes = ButtonDefaults.shapes()) {
+                OutlinedButton(onClick = onDismiss, shape = RoundedCornerShape(4.dp), border = LocalNeoBrutalBorder.current) {
                     Text(stringResource(Res.string.home_encrypted_later))
                 }
             }
