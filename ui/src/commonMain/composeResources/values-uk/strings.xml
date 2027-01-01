@@ -330,7 +330,7 @@
     <string name="onboarding_allow_media">Дозволити доступ до медіа</string>
     <string name="onboarding_files_access_covers_documents">Доступ до всіх файлів охоплює документи, завантаження та папки на SD-карті. Без нього для цих папок не можна створити резервну копію.</string>
     <string name="onboarding_storage_access">Доступ до сховища</string>
-    <string name="onboarding_S-DRIVE_needs_media_files">S-DRIVE потрібен доступ до медіа та файлів, щоб створювати їх резервні копії, і до сповіщень, щоб показувати хід передавання.</string>
+    <string name="onboarding_teledrive_needs_media_files">S-DRIVE потрібен доступ до медіа та файлів, щоб створювати їх резервні копії, і до сповіщень, щоб показувати хід передавання.</string>
 
     <!-- Onboarding: drive setup -->
     <string name="onboarding_channel_files_in_channel">Файлів у цьому каналі: %1$d</string>
@@ -709,7 +709,7 @@
 
     <!-- Drives and channels -->
     <string name="channels_channel_container">channel-container</string>
-    <string name="channels_create_one_S-DRIVE_store">Створіть його, і S-DRIVE зберігатиме ваші файли в цьому приватному каналі.</string>
+    <string name="channels_create_one_teledrive_store">Створіть його, і S-DRIVE зберігатиме ваші файли в цьому приватному каналі.</string>
     <string name="channels_creates_private_channel_account">Створює приватний канал у вашому акаунті. Назва допоможе розрізняти диски.</string>
     <string name="channels_creating_drive">Створення диска</string>
     <string name="channels_delete_confirm_hint">Введіть %1$s для підтвердження</string>

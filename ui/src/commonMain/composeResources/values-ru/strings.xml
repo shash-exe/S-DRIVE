@@ -330,7 +330,7 @@
     <string name="onboarding_allow_media">Разрешить доступ к медиа</string>
     <string name="onboarding_files_access_covers_documents">Доступ ко всем файлам включает документы, загрузки и SD-карту. Без него бэкап этих папок недоступен.</string>
     <string name="onboarding_storage_access">Доступ к хранилищу</string>
-    <string name="onboarding_S-DRIVE_needs_media_files">S-DRIVE требуется доступ к вашим файлам для резервного копирования и уведомления для отображения прогресса.</string>
+    <string name="onboarding_teledrive_needs_media_files">S-DRIVE требуется доступ к вашим файлам для резервного копирования и уведомления для отображения прогресса.</string>
 
     <!-- Onboarding: drive setup -->
     <string name="onboarding_channel_files_in_channel">Файлов в канале: %1$d</string>
@@ -709,7 +709,7 @@
 
     <!-- Drives and channels -->
     <string name="channels_channel_container">channel-container</string>
-    <string name="channels_create_one_S-DRIVE_store">Создайте диск, и S-DRIVE будет сохранять ваши файлы в этом приватном канале.</string>
+    <string name="channels_create_one_teledrive_store">Создайте диск, и S-DRIVE будет сохранять ваши файлы в этом приватном канале.</string>
     <string name="channels_creates_private_channel_account">Создает приватный канал в вашем аккаунте. Имя помогает различать диски.</string>
     <string name="channels_creating_drive">Создание диска</string>
     <string name="channels_delete_confirm_hint">Введите %1$s для подтверждения</string>

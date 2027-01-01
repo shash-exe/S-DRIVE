@@ -282,7 +282,7 @@
     <string name="onboarding_allow_media">Permitir acceso a multimedia</string>
     <string name="onboarding_files_access_covers_documents">El acceso a todos los archivos abarca documentos, descargas y carpetas de la tarjeta SD. Sin él, esas carpetas no se pueden respaldar.</string>
     <string name="onboarding_storage_access">Acceso al almacenamiento</string>
-    <string name="onboarding_S-DRIVE_needs_media_files">S-DRIVE necesita tus archivos multimedia y tus archivos para respaldarlos, y notificaciones para mostrar el progreso de las transferencias.</string>
+    <string name="onboarding_teledrive_needs_media_files">S-DRIVE necesita tus archivos multimedia y tus archivos para respaldarlos, y notificaciones para mostrar el progreso de las transferencias.</string>
 
     <!-- Onboarding: drive setup -->
     <string name="onboarding_channel_files_in_channel">%1$d archivos en este canal</string>
@@ -657,7 +657,7 @@
 
     <!-- Drives and channels -->
     <string name="channels_channel_container">channel-container</string>
-    <string name="channels_create_one_S-DRIVE_store">Crea una y S-DRIVE guardará tus archivos en ese canal privado.</string>
+    <string name="channels_create_one_teledrive_store">Crea una y S-DRIVE guardará tus archivos en ese canal privado.</string>
     <string name="channels_creates_private_channel_account">Crea un canal privado en tu cuenta. El nombre te ayuda a distinguir tus unidades.</string>
     <string name="channels_creating_drive">Creando unidad</string>
     <string name="channels_delete_confirm_hint">Escribe %1$s para confirmar</string>

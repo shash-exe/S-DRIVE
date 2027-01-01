@@ -282,7 +282,7 @@
     <string name="onboarding_allow_media">मीडिया एक्सेस दें</string>
     <string name="onboarding_files_access_covers_documents">सभी फ़ाइलों के एक्सेस में दस्तावेज़, डाउनलोड और SD कार्ड फ़ोल्डर शामिल हैं। इसके बिना इन फ़ोल्डरों का बैकअप नहीं हो सकता।</string>
     <string name="onboarding_storage_access">स्टोरेज एक्सेस</string>
-    <string name="onboarding_S-DRIVE_needs_media_files">बैकअप के लिए S-DRIVE को आपके मीडिया और फ़ाइलों की ज़रूरत है, और ट्रांसफ़र की प्रगति दिखाने के लिए नोटिफ़िकेशन की।</string>
+    <string name="onboarding_teledrive_needs_media_files">बैकअप के लिए S-DRIVE को आपके मीडिया और फ़ाइलों की ज़रूरत है, और ट्रांसफ़र की प्रगति दिखाने के लिए नोटिफ़िकेशन की।</string>
 
     <!-- Onboarding: drive setup -->
     <string name="onboarding_channel_files_in_channel">इस चैनल में %1$d फ़ाइलें</string>
@@ -657,7 +657,7 @@
 
     <!-- Drives and channels -->
     <string name="channels_channel_container">channel-container</string>
-    <string name="channels_create_one_S-DRIVE_store">एक ड्राइव बनाएं और S-DRIVE आपकी फ़ाइलें उस प्राइवेट चैनल में रखेगा।</string>
+    <string name="channels_create_one_teledrive_store">एक ड्राइव बनाएं और S-DRIVE आपकी फ़ाइलें उस प्राइवेट चैनल में रखेगा।</string>
     <string name="channels_creates_private_channel_account">आपके अकाउंट पर एक प्राइवेट चैनल बनाता है। नाम से आप अपनी ड्राइव को अलग पहचान सकते हैं।</string>
     <string name="channels_creating_drive">ड्राइव बन रही है</string>
     <string name="channels_delete_confirm_hint">पुष्टि के लिए %1$s लिखें</string>

@@ -258,7 +258,7 @@
     <string name="onboarding_allow_media">允许访问媒体文件</string>
     <string name="onboarding_files_access_covers_documents">所有文件访问权限涵盖文档、下载和 SD 卡文件夹，没有它这些文件夹就无法备份。</string>
     <string name="onboarding_storage_access">存储访问权限</string>
-    <string name="onboarding_S-DRIVE_needs_media_files">S-DRIVE 需要你的媒体和文件权限才能备份它们，还需要通知权限以显示传输进度。</string>
+    <string name="onboarding_teledrive_needs_media_files">S-DRIVE 需要你的媒体和文件权限才能备份它们，还需要通知权限以显示传输进度。</string>
 
     <!-- Onboarding: drive setup -->
     <string name="onboarding_channel_files_in_channel">此频道中有 %1$d 个文件</string>
@@ -631,7 +631,7 @@
 
     <!-- Drives and channels -->
     <string name="channels_channel_container">channel-container</string>
-    <string name="channels_create_one_S-DRIVE_store">创建一个频道，S-DRIVE 就会把你的文件存放在那个私密频道中。</string>
+    <string name="channels_create_one_teledrive_store">创建一个频道，S-DRIVE 就会把你的文件存放在那个私密频道中。</string>
     <string name="channels_creates_private_channel_account">在你的账号上创建一个私密频道，名称用于区分不同的云端硬盘。</string>
     <string name="channels_creating_drive">正在创建云端硬盘</string>
     <string name="channels_delete_confirm_hint">输入 %1$s 以确认</string>

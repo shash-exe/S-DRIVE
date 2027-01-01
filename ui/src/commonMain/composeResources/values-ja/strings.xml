@@ -258,7 +258,7 @@
     <string name="onboarding_allow_media">メディアへのアクセスを許可</string>
     <string name="onboarding_files_access_covers_documents">すべてのファイルへのアクセスには、ドキュメント、ダウンロード、SD カードのフォルダが含まれます。許可しないと、これらのフォルダはバックアップできません。</string>
     <string name="onboarding_storage_access">ストレージへのアクセス</string>
-    <string name="onboarding_S-DRIVE_needs_media_files">S-DRIVE はバックアップのためにメディアとファイルへのアクセスを、転送の進行状況を表示するために通知を必要とします。</string>
+    <string name="onboarding_teledrive_needs_media_files">S-DRIVE はバックアップのためにメディアとファイルへのアクセスを、転送の進行状況を表示するために通知を必要とします。</string>
 
     <!-- Onboarding: drive setup -->
     <string name="onboarding_channel_files_in_channel">このチャンネルに %1$d 個のファイル</string>
@@ -631,7 +631,7 @@
 
     <!-- Drives and channels -->
     <string name="channels_channel_container">channel-container</string>
-    <string name="channels_create_one_S-DRIVE_store">作成すると、S-DRIVE はその非公開チャンネルにファイルを保存します。</string>
+    <string name="channels_create_one_teledrive_store">作成すると、S-DRIVE はその非公開チャンネルにファイルを保存します。</string>
     <string name="channels_creates_private_channel_account">アカウントに非公開チャンネルを作成します。名前はドライブを見分けるのに役立ちます。</string>
     <string name="channels_creating_drive">ドライブを作成中</string>
     <string name="channels_delete_confirm_hint">確認のため %1$s と入力してください</string>

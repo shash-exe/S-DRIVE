@@ -258,7 +258,7 @@
     <string name="onboarding_allow_media">Cho phép truy cập phương tiện</string>
     <string name="onboarding_files_access_covers_documents">Quyền truy cập mọi tệp bao gồm tài liệu, tải xuống và thư mục thẻ SD. Nếu không có quyền này, các thư mục đó không thể được sao lưu.</string>
     <string name="onboarding_storage_access">Quyền truy cập bộ nhớ</string>
-    <string name="onboarding_S-DRIVE_needs_media_files">S-DRIVE cần quyền truy cập phương tiện và tệp để sao lưu chúng, và quyền thông báo để hiển thị tiến trình truyền tải.</string>
+    <string name="onboarding_teledrive_needs_media_files">S-DRIVE cần quyền truy cập phương tiện và tệp để sao lưu chúng, và quyền thông báo để hiển thị tiến trình truyền tải.</string>
 
     <!-- Onboarding: drive setup -->
     <string name="onboarding_channel_files_in_channel">%1$d tệp trong kênh này</string>
@@ -631,7 +631,7 @@
 
     <!-- Drives and channels -->
     <string name="channels_channel_container">channel-container</string>
-    <string name="channels_create_one_S-DRIVE_store">Tạo một ổ đĩa và S-DRIVE sẽ lưu tệp của bạn trong kênh riêng tư đó.</string>
+    <string name="channels_create_one_teledrive_store">Tạo một ổ đĩa và S-DRIVE sẽ lưu tệp của bạn trong kênh riêng tư đó.</string>
     <string name="channels_creates_private_channel_account">Tạo một kênh riêng tư trên tài khoản của bạn. Tên giúp bạn phân biệt các ổ đĩa.</string>
     <string name="channels_creating_drive">Đang tạo ổ đĩa</string>
     <string name="channels_delete_confirm_hint">Nhập %1$s để xác nhận</string>

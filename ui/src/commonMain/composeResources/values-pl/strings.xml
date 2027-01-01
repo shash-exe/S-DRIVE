@@ -330,7 +330,7 @@
     <string name="onboarding_allow_media">Zezwól na dostęp do multimediów</string>
     <string name="onboarding_files_access_covers_documents">Dostęp do wszystkich plików obejmuje dokumenty, pobrane pliki i foldery na karcie SD. Bez niego nie da się utworzyć kopii zapasowej tych folderów.</string>
     <string name="onboarding_storage_access">Dostęp do pamięci</string>
-    <string name="onboarding_S-DRIVE_needs_media_files">S-DRIVE potrzebuje dostępu do multimediów i plików, aby tworzyć ich kopię zapasową, oraz powiadomień, aby pokazywać postęp przesyłania.</string>
+    <string name="onboarding_teledrive_needs_media_files">S-DRIVE potrzebuje dostępu do multimediów i plików, aby tworzyć ich kopię zapasową, oraz powiadomień, aby pokazywać postęp przesyłania.</string>
 
     <!-- Onboarding: drive setup -->
     <string name="onboarding_channel_files_in_channel">Plików w tym kanale: %1$d</string>
@@ -709,7 +709,7 @@
 
     <!-- Drives and channels -->
     <string name="channels_channel_container">channel-container</string>
-    <string name="channels_create_one_S-DRIVE_store">Utwórz go, a S-DRIVE będzie przechowywać Twoje pliki w tym prywatnym kanale.</string>
+    <string name="channels_create_one_teledrive_store">Utwórz go, a S-DRIVE będzie przechowywać Twoje pliki w tym prywatnym kanale.</string>
     <string name="channels_creates_private_channel_account">Tworzy prywatny kanał na Twoim koncie. Nazwa pomaga odróżnić dyski.</string>
     <string name="channels_creating_drive">Tworzenie dysku</string>
     <string name="channels_delete_confirm_hint">Wpisz %1$s, aby potwierdzić</string>

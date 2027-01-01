@@ -282,7 +282,7 @@
     <string name="onboarding_allow_media">Medya erişimine izin ver</string>
     <string name="onboarding_files_access_covers_documents">Tüm dosyalara erişim belgeleri, indirilenleri ve SD kart klasörlerini kapsar. Bu izin olmadan bu klasörler yedeklenemez.</string>
     <string name="onboarding_storage_access">Depolama erişimi</string>
-    <string name="onboarding_S-DRIVE_needs_media_files">S-DRIVE, medyanızı ve dosyalarınızı yedeklemek için onlara, aktarım ilerlemesini göstermek için de bildirimlere erişmeli.</string>
+    <string name="onboarding_teledrive_needs_media_files">S-DRIVE, medyanızı ve dosyalarınızı yedeklemek için onlara, aktarım ilerlemesini göstermek için de bildirimlere erişmeli.</string>
 
     <!-- Onboarding: drive setup -->
     <string name="onboarding_channel_files_in_channel">Bu kanalda %1$d dosya</string>
@@ -657,7 +657,7 @@
 
     <!-- Drives and channels -->
     <string name="channels_channel_container">channel-container</string>
-    <string name="channels_create_one_S-DRIVE_store">Bir tane oluşturun, S-DRIVE dosyalarınızı o özel kanalda saklasın.</string>
+    <string name="channels_create_one_teledrive_store">Bir tane oluşturun, S-DRIVE dosyalarınızı o özel kanalda saklasın.</string>
     <string name="channels_creates_private_channel_account">Hesabınızda özel bir kanal oluşturur. Ad, sürücülerinizi ayırt etmenize yardımcı olur.</string>
     <string name="channels_creating_drive">Sürücü oluşturuluyor</string>
     <string name="channels_delete_confirm_hint">Onaylamak için %1$s yazın</string>

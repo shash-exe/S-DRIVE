@@ -378,7 +378,7 @@
     <string name="onboarding_allow_media">السماح بالوصول إلى الوسائط</string>
     <string name="onboarding_files_access_covers_documents">يشمل الوصول إلى كل الملفات المستندات والتنزيلات ومجلدات بطاقة SD. بدونه لا يمكن نسخ هذه المجلدات احتياطيًا.</string>
     <string name="onboarding_storage_access">الوصول إلى التخزين</string>
-    <string name="onboarding_S-DRIVE_needs_media_files">يحتاج S-DRIVE إلى وسائطك وملفاتك لنسخها احتياطيًا، وإلى الإشعارات لعرض تقدم النقل.</string>
+    <string name="onboarding_teledrive_needs_media_files">يحتاج S-DRIVE إلى وسائطك وملفاتك لنسخها احتياطيًا، وإلى الإشعارات لعرض تقدم النقل.</string>
 
     <!-- Onboarding: drive setup -->
     <string name="onboarding_channel_files_in_channel">%1$d ملف في هذه القناة</string>
@@ -761,7 +761,7 @@
 
     <!-- Drives and channels -->
     <string name="channels_channel_container">channel-container</string>
-    <string name="channels_create_one_S-DRIVE_store">أنشئ واحدًا وسيحفظ S-DRIVE ملفاتك في تلك القناة الخاصة.</string>
+    <string name="channels_create_one_teledrive_store">أنشئ واحدًا وسيحفظ S-DRIVE ملفاتك في تلك القناة الخاصة.</string>
     <string name="channels_creates_private_channel_account">يُنشئ قناة خاصة على حسابك. يساعدك الاسم على التمييز بين محركات الأقراص.</string>
     <string name="channels_creating_drive">جارٍ إنشاء محرك الأقراص</string>
     <string name="channels_delete_confirm_hint">اكتب %1$s للتأكيد</string>

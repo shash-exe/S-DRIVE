@@ -282,7 +282,7 @@
     <string name="onboarding_allow_media">Allow media access</string>
     <string name="onboarding_files_access_covers_documents">All-files access covers documents, downloads and SD card folders. Without it those folders cannot be backed up.</string>
     <string name="onboarding_storage_access">Storage access</string>
-    <string name="onboarding_S-DRIVE_needs_media_files">S-DRIVE needs your media and your files to back them up, and notifications to show transfer progress.</string>
+    <string name="onboarding_teledrive_needs_media_files">S-DRIVE needs your media and your files to back them up, and notifications to show transfer progress.</string>
 
     <!-- Onboarding: drive setup -->
     <string name="onboarding_channel_files_in_channel">%1$d files in this channel</string>
@@ -657,7 +657,7 @@
 
     <!-- Drives and channels -->
     <string name="channels_channel_container">channel-container</string>
-    <string name="channels_create_one_S-DRIVE_store">Create one and S-DRIVE will store your files in that private channel.</string>
+    <string name="channels_create_one_teledrive_store">Create one and S-DRIVE will store your files in that private channel.</string>
     <string name="channels_creates_private_channel_account">Creates a private channel on your account. The name helps you tell your drives apart.</string>
     <string name="channels_creating_drive">Creating drive</string>
     <string name="channels_delete_confirm_hint">Type %1$s to confirm</string>

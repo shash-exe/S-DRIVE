@@ -274,7 +274,7 @@
     <string name="onboarding_allow_media">Izinkan akses ke media</string>
     <string name="onboarding_files_access_covers_documents">Akses ke semua file mencakup dokumen, unduhan, dan kartu SD. Tanpa izin ini, folder tersebut tidak dapat dicadangkan.</string>
     <string name="onboarding_storage_access">Akses penyimpanan</string>
-    <string name="onboarding_S-DRIVE_needs_media_files">S-DRIVE memerlukan izin akses file dan media untuk mencadangkannya, serta notifikasi untuk menampilkan progres transfer.</string>
+    <string name="onboarding_teledrive_needs_media_files">S-DRIVE memerlukan izin akses file dan media untuk mencadangkannya, serta notifikasi untuk menampilkan progres transfer.</string>
 
     <!-- Onboarding: drive setup -->
     <string name="onboarding_channel_files_in_channel">%1$d file di channel ini</string>
@@ -655,7 +655,7 @@
 
     <!-- Drives and channels -->
     <string name="channels_channel_container">channel-container</string>
-    <string name="channels_create_one_S-DRIVE_store">Buat sebuah drive dan S-DRIVE akan menyimpan file Anda di channel pribadi tersebut.</string>
+    <string name="channels_create_one_teledrive_store">Buat sebuah drive dan S-DRIVE akan menyimpan file Anda di channel pribadi tersebut.</string>
     <string name="channels_creates_private_channel_account">Membuat sebuah channel Telegram pribadi di akun Anda. Penamaan membantu Anda membedakan berbagai drive Anda.</string>
     <string name="channels_creating_drive">Membuat drive</string>
     <string name="channels_delete_confirm_hint">Ketik %1$s untuk mengonfirmasi</string>
