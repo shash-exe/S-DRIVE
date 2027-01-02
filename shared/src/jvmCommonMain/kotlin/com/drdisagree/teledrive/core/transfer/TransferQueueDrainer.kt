@@ -168,10 +168,9 @@ class TransferQueueDrainer(
     }
 
     private suspend fun claimNextQueued(includeBackups: Boolean): String? = claimLock.withLock {
-        val uploading = executing.values.any { !it.isIncoming }
         var next: TransferEntity
         do {
-            next = nextClaimable(includeBackups, executing.keys, includeUploads = !uploading)
+            next = nextClaimable(includeBackups, executing.keys, includeUploads = true)
                 ?: return@withLock null
         } while (transferDao.claimQueued(next.id, System.currentTimeMillis()) == 0)
 
