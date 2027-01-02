@@ -293,18 +293,18 @@ internal fun BackupCard(
                             if (session.status == BackupSessionStatus.PAUSED) {
                                 Button(
                                     onClick = { onResume(session.id) },
-                                    shapes = ButtonDefaults.shapes()
+                                    shape = RoundedCornerShape(4.dp), border = LocalNeoBrutalBorder.current
                                 ) { Text(stringResource(Res.string.common_resume)) }
                             } else {
                                 Button(
                                     onClick = { onPause(session.id) },
-                                    shapes = ButtonDefaults.shapes()
+                                    shape = RoundedCornerShape(4.dp), border = LocalNeoBrutalBorder.current
                                 ) { Text(stringResource(Res.string.common_pause)) }
                             }
 
                             OutlinedButton(
                                 onClick = { onCancel(session.id) },
-                                shapes = ButtonDefaults.shapes()
+                                shape = RoundedCornerShape(4.dp), border = LocalNeoBrutalBorder.current
                             ) { Text(stringResource(Res.string.common_cancel)) }
                         }
                     }
@@ -363,7 +363,7 @@ internal fun BackupCard(
                         if (transfersFailedOnly) {
                             OutlinedButton(
                                 onClick = onRetryFailedTransfers,
-                                shapes = ButtonDefaults.shapes()
+                                shape = RoundedCornerShape(4.dp), border = LocalNeoBrutalBorder.current
                             ) { Text(stringResource(Res.string.common_retry)) }
                         }
                     }
