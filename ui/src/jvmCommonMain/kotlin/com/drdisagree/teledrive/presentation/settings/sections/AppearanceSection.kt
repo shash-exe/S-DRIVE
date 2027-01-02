@@ -225,7 +225,7 @@ internal fun AppearanceSection(state: SettingsUiState, viewModel: SettingsViewMo
             )
         }
 
-        add(visible = liquidGlassSupported) {
+        add(visible = false) {
             SettingsSwitchRow(
                 icon = Icons.Filled.BlurOn,
                 title = stringResource(Res.string.settings_liquid_glass),
@@ -235,7 +235,7 @@ internal fun AppearanceSection(state: SettingsUiState, viewModel: SettingsViewMo
             )
         }
 
-        add(visible = liquidGlassSupported && prefs.liquidGlass) {
+        add(visible = false) {
             SettingsSwitchRow(
                 icon = Icons.Filled.BatterySaver,
                 title = stringResource(Res.string.settings_liquid_glass_battery_saver),

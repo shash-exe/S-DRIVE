@@ -58,7 +58,27 @@ fun TeleDriveTheme(
             outline = Color(0xFF0A0A0A),
             outlineVariant = Color(0xFF0A0A0A)
         )
-        ThemeStyle.NEO_BRUTALISM_AMOLED_DARK -> baseScheme.toPureBlack().copy(
+        ThemeStyle.NEO_BRUTALISM_AMOLED_DARK -> baseScheme.copy(
+            background = Color(0xFF09090B),
+            onBackground = Color(0xFFFAFAFA),
+            surface = Color(0xFF121215),
+            onSurface = Color(0xFFFAFAFA),
+            surfaceVariant = Color(0xFF1A1A1E),
+            onSurfaceVariant = Color(0xFFA1A1AA),
+            surfaceContainerLowest = Color(0xFF09090B),
+            surfaceContainerLow = Color(0xFF101013),
+            surfaceContainer = Color(0xFF121215),
+            surfaceContainerHigh = Color(0xFF18181B),
+            surfaceContainerHighest = Color(0xFF202024),
+            primary = Color(0xFFFAFAFA),
+            onPrimary = Color(0xFF09090B),
+            secondary = Color(0xFFA1A1AA),
+            onSecondary = Color(0xFF09090B),
+            outline = Color(0xFF27272A),
+            outlineVariant = Color(0xFF27272A),
+            error = Color(0xFFEF4444),
+            onError = Color(0xFFFAFAFA)
+        ).copy(
             primary = Color(0xFFFFE600),
             onPrimary = Color(0xFF0A0A0A),
             primaryContainer = Color(0xFFFFE600),

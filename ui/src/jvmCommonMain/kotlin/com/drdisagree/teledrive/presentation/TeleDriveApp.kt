@@ -113,7 +113,7 @@ fun TeleDriveApp(
         true
     }
 
-    val liquidGlass = state.liquidGlass && liquidGlassSupported
+    val liquidGlass = false // Disabled for Neo-Brutalist performance
 
     TeleDriveTheme(
         darkTheme = darkTheme,
