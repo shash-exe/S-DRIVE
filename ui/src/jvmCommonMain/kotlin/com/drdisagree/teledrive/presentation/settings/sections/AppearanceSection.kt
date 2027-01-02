@@ -1,37 +1,52 @@
 package com.drdisagree.teledrive.presentation.settings.sections
 
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Archive
-import androidx.compose.material.icons.filled.BatterySaver
-import androidx.compose.material.icons.filled.BlurOn
-import androidx.compose.material.icons.filled.Brightness6
-import androidx.compose.material.icons.filled.Contrast
+import androidx.compose.material.icons.filled.DarkMode
 import androidx.compose.material.icons.filled.GridView
 import androidx.compose.material.icons.filled.History
 import androidx.compose.material.icons.filled.Language
+import androidx.compose.material.icons.filled.LightMode
 import androidx.compose.material.icons.filled.Link
-import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.UnfoldLess
 import androidx.compose.material.icons.filled.ViewColumn
 import androidx.compose.material.icons.filled.ViewComfy
 import androidx.compose.material.icons.filled.ViewModule
 import androidx.compose.material.icons.filled.VisibilityOff
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
 import com.drdisagree.teledrive.domain.model.AppLanguage
 import com.drdisagree.teledrive.domain.model.AppTheme
 import com.drdisagree.teledrive.domain.model.LauncherIcon
 import com.drdisagree.teledrive.domain.model.LayoutDensity
-import com.drdisagree.teledrive.domain.model.ThemeColor
 import com.drdisagree.teledrive.domain.model.ThemeStyle
 import com.drdisagree.teledrive.domain.model.ViewMode
 import com.drdisagree.teledrive.presentation.components.ChoiceDialog
-import com.drdisagree.teledrive.presentation.components.glass.liquidGlassSupported
 import com.drdisagree.teledrive.presentation.platform.LocalLauncherIconOptions
-import com.drdisagree.teledrive.presentation.platform.LocalPlatformCapabilities
 import com.drdisagree.teledrive.presentation.settings.LauncherIconPicker
 import com.drdisagree.teledrive.presentation.settings.SettingsClickRow
 import com.drdisagree.teledrive.presentation.settings.SettingsGroup
@@ -39,45 +54,30 @@ import com.drdisagree.teledrive.presentation.settings.SettingsSliderRow
 import com.drdisagree.teledrive.presentation.settings.SettingsSwitchRow
 import com.drdisagree.teledrive.presentation.settings.SettingsUiState
 import com.drdisagree.teledrive.presentation.settings.SettingsViewModel
-import com.drdisagree.teledrive.presentation.settings.ThemeColorPicker
 import com.drdisagree.teledrive.resources.Res
 import com.drdisagree.teledrive.resources.language_labels
 import com.drdisagree.teledrive.resources.launcher_icon_labels
 import com.drdisagree.teledrive.resources.settings_app_icon
 import com.drdisagree.teledrive.resources.settings_archived_shortcut
-import com.drdisagree.teledrive.resources.settings_color_style
-import com.drdisagree.teledrive.resources.settings_color_style_system
 import com.drdisagree.teledrive.resources.settings_compact_layout
 import com.drdisagree.teledrive.resources.settings_gallery_grid_columns
 import com.drdisagree.teledrive.resources.settings_gallery_grid_view
 import com.drdisagree.teledrive.resources.settings_grid_columns
 import com.drdisagree.teledrive.resources.settings_grid_view
-import com.drdisagree.teledrive.resources.settings_group_colors
 import com.drdisagree.teledrive.resources.settings_group_content
-import com.drdisagree.teledrive.resources.settings_group_display
 import com.drdisagree.teledrive.resources.settings_group_layout
 import com.drdisagree.teledrive.resources.settings_hidden_shortcut
 import com.drdisagree.teledrive.resources.settings_language
 import com.drdisagree.teledrive.resources.settings_link_previews
 import com.drdisagree.teledrive.resources.settings_link_previews_subtitle
-import com.drdisagree.teledrive.resources.settings_liquid_glass
-import com.drdisagree.teledrive.resources.settings_liquid_glass_battery_saver
-import com.drdisagree.teledrive.resources.settings_liquid_glass_battery_saver_summary
-import com.drdisagree.teledrive.resources.settings_liquid_glass_summary
-import com.drdisagree.teledrive.resources.settings_pure_black
-import com.drdisagree.teledrive.resources.settings_pure_black_summary
 import com.drdisagree.teledrive.resources.settings_recent_files
 import com.drdisagree.teledrive.resources.settings_recent_files_subtitle
 import com.drdisagree.teledrive.resources.settings_shows_archived_collection_home
 import com.drdisagree.teledrive.resources.settings_shows_hidden_collection_home
 import com.drdisagree.teledrive.resources.settings_theme
 import com.drdisagree.teledrive.resources.settings_tighter_list_rows_without
-import com.drdisagree.teledrive.resources.theme_color_labels
 import com.drdisagree.teledrive.resources.theme_dark
-import com.drdisagree.teledrive.resources.theme_labels
 import com.drdisagree.teledrive.resources.theme_light
-import com.drdisagree.teledrive.resources.theme_style_labels
-import com.drdisagree.teledrive.resources.theme_system
 import java.text.Collator
 import java.util.Locale
 import org.jetbrains.compose.resources.stringArrayResource
@@ -86,42 +86,16 @@ import org.jetbrains.compose.resources.stringResource
 @Composable
 internal fun AppearanceSection(state: SettingsUiState, viewModel: SettingsViewModel) {
     val prefs = state.preferences
-    val capabilities = LocalPlatformCapabilities.current
-
-    var showThemeDialog by remember { mutableStateOf(false) }
     var showLanguageDialog by remember { mutableStateOf(false) }
 
     val iconOptions = LocalLauncherIconOptions.current
     val iconLabels = LauncherIcon.entries.zip(stringArrayResource(Res.array.launcher_icon_labels)).toMap()
 
-    var showStyleDialog by remember { mutableStateOf(false) }
-
-    val colorLabels = ThemeColor.entries.zip(stringArrayResource(Res.array.theme_color_labels)).toMap()
-    val styleLabels = ThemeStyle.entries.zip(stringArrayResource(Res.array.theme_style_labels))
-
     val languageLabels = stringArrayResource(Res.array.language_labels)
     val languageOptions = remember(languageLabels) {
         val collator = Collator.getInstance(Locale.ROOT)
         val options = AppLanguage.entries.zip(languageLabels)
-
         options.take(1) + options.drop(1).sortedWith(compareBy(collator) { it.second })
-    }
-
-    val themeColors = ThemeColor.entries.filter { it != ThemeColor.AUTO || capabilities.supportsDynamicColor }
-    val themeColor = prefs.themeColor?.takeIf { it in themeColors }
-        ?: if (capabilities.supportsDynamicColor) ThemeColor.AUTO else ThemeColor.BLUE
-
-    if (showThemeDialog) {
-        ChoiceDialog(
-            title = stringResource(Res.string.settings_theme),
-            options = AppTheme.entries.zip(stringArrayResource(Res.array.theme_labels)),
-            selected = prefs.theme,
-            onSelect = { choice ->
-                showThemeDialog = false
-                viewModel.update { it.copy(theme = choice) }
-            },
-            onDismiss = { showThemeDialog = false }
-        )
     }
 
     if (showLanguageDialog) {
@@ -134,19 +108,6 @@ internal fun AppearanceSection(state: SettingsUiState, viewModel: SettingsViewMo
                 viewModel.update { it.copy(language = choice) }
             },
             onDismiss = { showLanguageDialog = false }
-        )
-    }
-
-    if (showStyleDialog) {
-        ChoiceDialog(
-            title = stringResource(Res.string.settings_color_style),
-            options = styleLabels,
-            selected = prefs.themeStyle,
-            onSelect = { choice ->
-                showStyleDialog = false
-                viewModel.update { it.copy(themeStyle = choice) }
-            },
-            onDismiss = { showStyleDialog = false }
         )
     }
 
@@ -174,77 +135,52 @@ internal fun AppearanceSection(state: SettingsUiState, viewModel: SettingsViewMo
         }
     }
 
-    SettingsGroup(stringResource(Res.string.settings_group_colors)) {
+    // Side-by-side Theme selector (Light Neo-Brutalism & ui-sdk.dev Dark)
+    SettingsGroup(stringResource(Res.string.settings_theme)) {
         add {
-            ThemeColorPicker(
-                colors = themeColors,
-                labels = colorLabels,
-                selected = themeColor,
-                style = if (themeColor == ThemeColor.AUTO) ThemeStyle.NEO_BRUTALISM_LIGHT else prefs.themeStyle,
-                onSelect = { choice -> viewModel.update { it.copy(themeColor = choice) } }
-            )
-        }
-
-        add {
-            SettingsClickRow(
-                icon = Icons.Filled.Palette,
-                title = stringResource(Res.string.settings_color_style),
-                subtitle = if (themeColor == ThemeColor.AUTO) {
-                    stringResource(Res.string.settings_color_style_system)
-                } else {
-                    styleLabels.first { it.first == prefs.themeStyle }.second
-                },
-                enabled = themeColor != ThemeColor.AUTO,
-                onClick = { showStyleDialog = true }
-            )
-        }
-    }
-
-    SettingsGroup(stringResource(Res.string.settings_group_display)) {
-        add {
-            SettingsClickRow(
-                icon = Icons.Filled.Brightness6,
-                title = stringResource(Res.string.settings_theme),
-                subtitle = when (prefs.theme) {
-                    AppTheme.LIGHT -> stringResource(Res.string.theme_light)
-                    AppTheme.DARK -> stringResource(Res.string.theme_dark)
-                    AppTheme.SYSTEM -> stringResource(Res.string.theme_system)
-                },
-                onClick = { showThemeDialog = true }
-            )
-        }
-
-        add {
-            SettingsSwitchRow(
-                icon = Icons.Filled.Contrast,
-                title = stringResource(Res.string.settings_pure_black),
-                subtitle = stringResource(Res.string.settings_pure_black_summary),
-                checked = prefs.pureBlack,
-                enabled = prefs.theme != AppTheme.LIGHT,
-                onChange = { value -> viewModel.update { it.copy(pureBlack = value) } }
-            )
-        }
-
-        add(visible = false) {
-            SettingsSwitchRow(
-                icon = Icons.Filled.BlurOn,
-                title = stringResource(Res.string.settings_liquid_glass),
-                subtitle = stringResource(Res.string.settings_liquid_glass_summary),
-                checked = prefs.liquidGlass,
-                onChange = { value -> viewModel.update { it.copy(liquidGlass = value) } }
-            )
-        }
-
-        add(visible = false) {
-            SettingsSwitchRow(
-                icon = Icons.Filled.BatterySaver,
-                title = stringResource(Res.string.settings_liquid_glass_battery_saver),
-                subtitle = stringResource(Res.string.settings_liquid_glass_battery_saver_summary),
-                checked = prefs.liquidGlassBatterySaver,
-                onChange = { value ->
-                    viewModel.update { it.copy(liquidGlassBatterySaver = value) }
-                }
-            )
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 16.dp, vertical = 12.dp),
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                ThemeCard(
+                    modifier = Modifier.weight(1f),
+                    label = stringResource(Res.string.theme_light),
+                    icon = Icons.Filled.LightMode,
+                    selected = prefs.theme == AppTheme.LIGHT,
+                    previewBg = Color(0xFFFFFEF0),
+                    previewFg = Color(0xFF0A0A0A),
+                    onClick = {
+                        viewModel.update {
+                            it.copy(
+                                theme = AppTheme.LIGHT,
+                                themeStyle = ThemeStyle.NEO_BRUTALISM_LIGHT,
+                                pureBlack = false,
+                                liquidGlass = false
+                            )
+                        }
+                    }
+                )
+                ThemeCard(
+                    modifier = Modifier.weight(1f),
+                    label = stringResource(Res.string.theme_dark),
+                    icon = Icons.Filled.DarkMode,
+                    selected = prefs.theme == AppTheme.DARK,
+                    previewBg = Color(0xFF09090B),
+                    previewFg = Color(0xFFFAFAFA),
+                    onClick = {
+                        viewModel.update {
+                            it.copy(
+                                theme = AppTheme.DARK,
+                                themeStyle = ThemeStyle.NEO_BRUTALISM_AMOLED_DARK,
+                                pureBlack = false,
+                                liquidGlass = false
+                            )
+                        }
+                    }
+                )
+            }
         }
     }
 
@@ -355,5 +291,45 @@ internal fun AppearanceSection(state: SettingsUiState, viewModel: SettingsViewMo
                 }
             )
         }
+    }
+}
+
+@Composable
+private fun ThemeCard(
+    modifier: Modifier = Modifier,
+    label: String,
+    icon: androidx.compose.ui.graphics.vector.ImageVector,
+    selected: Boolean,
+    previewBg: Color,
+    previewFg: Color,
+    onClick: () -> Unit
+) {
+    val shape = RoundedCornerShape(4.dp)
+    val borderColor = if (selected) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.outline
+    val borderWidth = if (selected) 2.5.dp else 1.5.dp
+
+    Column(
+        modifier = modifier
+            .clip(shape)
+            .background(previewBg)
+            .border(borderWidth, borderColor, shape)
+            .clickable(onClick = onClick)
+            .padding(vertical = 14.dp, horizontal = 12.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Icon(
+            imageVector = icon,
+            contentDescription = label,
+            tint = previewFg,
+            modifier = Modifier.size(22.dp)
+        )
+        Spacer(Modifier.height(6.dp))
+        Text(
+            text = label,
+            color = previewFg,
+            style = MaterialTheme.typography.labelLarge.copy(
+                fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium
+            )
+        )
     }
 }
